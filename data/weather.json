@@ -2,79 +2,79 @@
   "source": "Open-Meteo",
   "source_url": "https://open-meteo.com/",
   "license": "CC BY 4.0",
-  "updated_at": "2026-12-04T22:38:30+00:00",
+  "updated_at": "2026-12-05T08:07:35+00:00",
   "cities": {
     "spb": {
       "name": "Санкт-Петербург",
-      "temperature": 1.1,
-      "feels_like": -2.8,
-      "wind": 3.1,
+      "temperature": 2.2,
+      "feels_like": -2.2,
+      "wind": 4.4,
       "code": 3,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:29+00:00"
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "moscow": {
       "name": "Москва",
-      "temperature": -6.8,
-      "feels_like": -10.6,
-      "wind": 1.22,
-      "code": 2,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:29+00:00"
+      "temperature": -5.0,
+      "feels_like": -8.4,
+      "wind": 1.0,
+      "code": 3,
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "kazan": {
       "name": "Казань",
-      "temperature": -4.8,
-      "feels_like": -8.8,
-      "wind": 1.78,
+      "temperature": -7.0,
+      "feels_like": -11.3,
+      "wind": 1.88,
       "code": 3,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:30+00:00"
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "ekb": {
       "name": "Екатеринбург",
-      "temperature": -14.2,
-      "feels_like": -18.6,
-      "wind": 1.51,
-      "code": 1,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:30+00:00"
+      "temperature": -9.5,
+      "feels_like": -14.1,
+      "wind": 2.22,
+      "code": 2,
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "novosibirsk": {
       "name": "Новосибирск",
-      "temperature": -20.0,
-      "feels_like": -25.6,
-      "wind": 3.36,
+      "temperature": -19.0,
+      "feels_like": -24.8,
+      "wind": 3.55,
       "code": 71,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:30+00:00"
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "krasnodar": {
       "name": "Краснодар",
-      "temperature": -2.8,
-      "feels_like": -5.8,
-      "wind": 0.91,
-      "code": 71,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:30+00:00"
+      "temperature": -1.5,
+      "feels_like": -4.7,
+      "wind": 1.2,
+      "code": 3,
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "vladivostok": {
       "name": "Владивосток",
-      "temperature": -4.1,
-      "feels_like": -10.4,
-      "wind": 5.71,
-      "code": 2,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:30+00:00"
+      "temperature": -3.5,
+      "feels_like": -8.9,
+      "wind": 4.05,
+      "code": 3,
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     },
     "obninsk": {
       "name": "Обнинск",
-      "temperature": -6.7,
-      "feels_like": -10.6,
-      "wind": 1.56,
+      "temperature": -6.8,
+      "feels_like": -10.4,
+      "wind": 0.86,
       "code": 3,
-      "observed_at": "2026-12-04T22:30Z",
-      "updated_at": "2026-12-04T22:38:29+00:00"
+      "observed_at": "2026-12-05T08:00Z",
+      "updated_at": "2026-12-05T08:07:35+00:00"
     }
   }
 }
