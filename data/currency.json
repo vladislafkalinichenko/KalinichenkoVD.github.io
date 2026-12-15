@@ -1,11 +1,11 @@
 {
   "source": "Банк России",
   "source_url": "https://www.cbr.ru/currency_base/daily/",
-  "effective_date": "2026-12-15",
-  "updated_at": "2026-12-14T19:44:22+00:00",
+  "effective_date": "2026-12-16",
+  "updated_at": "2026-12-15T15:30:47+00:00",
   "rates": {
-    "USD": 83.4818,
-    "EUR": 90.3273,
-    "CNY": 12.3961
+    "USD": 83.3603,
+    "EUR": 89.6457,
+    "CNY": 12.3735
   }
 }
